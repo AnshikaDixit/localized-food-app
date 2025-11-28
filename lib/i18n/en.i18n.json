@@ -1,0 +1,71 @@
+{
+  "appTitle": "Recipe App",
+  "home": {
+    "loading": "Loading...",
+    "error": "Error"
+  },
+  "details": {
+    "ingredients": "Ingredients",
+    "instructions": "Instructions",
+    "prepTime": "Prep",
+    "cookTime": "Cook",
+    "servings": "Servings",
+    "difficulty": "Difficulty",
+    "minutes": "mins"
+  },
+  "settings": {
+    "language": "Language"
+  },
+  "recipesData(map)": {
+    "1": {
+      "name": "Classic Margherita Pizza",
+      "ingredients": ["Pizza dough", "Tomato sauce", "Fresh mozzarella", "Basil", "Olive oil"],
+      "instructions": ["Preheat oven to 475°F.", "Roll dough, spread sauce.", "Top with cheese and basil.", "Bake 12-15 mins."]
+    },
+    "2": {
+      "name": "Vegetarian Stir-Fry",
+      "ingredients": ["Tofu", "Broccoli", "Carrots", "Soy sauce", "Ginger", "Garlic"],
+      "instructions": ["Heat oil.", "Sauté ginger and garlic.", "Add tofu and veggies.", "Add soy sauce and serve."]
+    },
+    "3": {
+      "name": "Chocolate Chip Cookies",
+      "ingredients": ["Flour", "Butter", "Sugar", "Eggs", "Chocolate chips"],
+      "instructions": ["Preheat oven.", "Mix butter and sugar.", "Add eggs and flour.", "Fold in chips.", "Bake 10 mins."]
+    },
+    "4": {
+      "name": "Chicken Alfredo Pasta",
+      "ingredients": ["Fettuccine", "Chicken", "Cream", "Parmesan", "Garlic"],
+      "instructions": ["Cook pasta.", "Cook chicken.", "Make sauce with cream and cheese.", "Combine."]
+    },
+    "5": {
+      "name": "Mango Salsa Chicken",
+      "ingredients": ["Chicken thighs", "Mango", "Red onion", "Cilantro", "Lime"],
+      "instructions": ["Grill chicken.", "Mix salsa ingredients.", "Top chicken with salsa."]
+    },
+    "6": {
+      "name": "Quinoa Salad with Avocado",
+      "ingredients": ["Quinoa", "Avocado", "Tomatoes", "Cucumber", "Feta"],
+      "instructions": ["Cook quinoa.", "Chop veggies.", "Mix everything with dressing."]
+    },
+    "7": {
+      "name": "Tomato Basil Bruschetta",
+      "ingredients": ["Baguette", "Tomatoes", "Basil", "Garlic", "Balsamic"],
+      "instructions": ["Toast bread.", "Mix tomatoes and basil.", "Top bread and drizzle balsamic."]
+    },
+    "8": {
+      "name": "Beef and Broccoli Stir-Fry",
+      "ingredients": ["Beef", "Broccoli", "Soy sauce", "Ginger", "Cornstarch"],
+      "instructions": ["Cook beef.", "Stir fry broccoli.", "Add sauce and simmer."]
+    },
+    "9": {
+      "name": "Caprese Salad",
+      "ingredients": ["Tomatoes", "Mozzarella", "Basil", "Balsamic glaze"],
+      "instructions": ["Slice tomatoes and cheese.", "Layer with basil.", "Drizzle glaze."]
+    },
+    "10": {
+      "name": "Shrimp Scampi Pasta",
+      "ingredients": ["Linguine", "Shrimp", "Garlic", "White wine", "Lemon"],
+      "instructions": ["Cook pasta.", "Sauté shrimp and garlic.", "Add wine and lemon.", "Toss with pasta."]
+    }
+  }
+}
